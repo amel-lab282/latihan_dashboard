@@ -45,7 +45,7 @@ col2.metric("Jumlah Produk Terjual",format_angka(total_unit) + "unit",border=Tru
 
 
 # Agresi Penjualan Dalam Bulanan
-bulanan = df.groupby("Bulan", as_indext=False)["Total Penjualan].sum()
+bulanan = df.groupby("Bulan", as_indext=False)["Total Penjualan"].sum()
 bulanan = bulanan.short_values("Bulan")
 bulanan["Bulan"] = bulanan["Bulan"].str.spliy("-").str[-1]
 bulanan["Penjualan (Juta)"] = (bulanan["Total Penjualan"].sum() / 1000000)
